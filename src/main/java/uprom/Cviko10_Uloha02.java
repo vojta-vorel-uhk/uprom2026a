@@ -8,6 +8,9 @@ public class Cviko10_Uloha02
         // TODO:
         //  Použij pole texts jako vstup do metody fillExample z Cviko10_Utils
         //  Pak vypiš první a poslední prvek pole
+        Cviko10_Utils.fillExample(texts);
+        System.out.println(texts[0]);
+        System.out.println(texts[texts.length-1]);
     }
 
 }

@@ -16,5 +16,12 @@ public class Cviko10_Uloha03
     // TODO 1:
     //  Doplň metodu "add", která uloží daný string
     //  na vhodnou pozici v poli texts
-
+    public static void add(String[] texts, String text){
+        for(int i=0; i<texts.length; i++){
+            if(texts[i]==null){
+                texts[i] = text;
+                return;
+            }
+        }
+    }
 }
