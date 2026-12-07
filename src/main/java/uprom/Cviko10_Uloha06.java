@@ -1,4 +1,4 @@
-﻿package uprom;
+package uprom;
 
 public class Cviko10_Uloha06
 {

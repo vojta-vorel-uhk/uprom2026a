@@ -4,6 +4,28 @@ public class Cviko11_UlohaT2
 {
     public static void main(String[] args)
     {
+
+        float[] f1= {670,671,3698};
+        float[] f2= {658,687,3984};
+        System.out.println(
+                pocetVyher(f1,f2,10)
+                );
+    }
+
+    public static int pocetVyher(
+            float[] mojeSkore,
+            float[] ciziSkore,
+            float minRozdil)
+    {
+        if(mojeSkore.length != ciziSkore.length)
+            return -1;
+        int count = 0;
+        for (int i=0; i<mojeSkore.length;i++){
+            if( mojeSkore[i] > ciziSkore[i]+minRozdil ){
+                count++;
+            }
+        }
+        return count;
     }
 
     // TODO:

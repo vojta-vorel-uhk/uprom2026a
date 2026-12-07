@@ -7,7 +7,9 @@ public class Cviko11_UlohaT5
     }
     public static void swap(int[] p, int a, int b)
     {
-
+        int temp = p[a];
+        p[a] = p[b];
+        p[b] = temp;
     }
 
 }

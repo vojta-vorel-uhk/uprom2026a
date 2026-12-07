@@ -6,6 +6,20 @@ public class Cviko11_UlohaT4
     {
     }
 
+    public static int ovladlAdamek(
+            int[] a,
+            int[] b,
+            int[] c)
+    {
+        int count=0;
+        for(int i=0; i<a.length; i++){
+            if(a[i] > (a[i]+b[i]+c[i])/2){
+                count++;
+            }
+        }
+        return count;
+    }
+
     // TODO:
     //    Prezidentských voleb se zůčastnili tři kandidáti: Adámek,
     //    Bárta a Cibulka. Říkáme, že kandidát ovládl určitý volební

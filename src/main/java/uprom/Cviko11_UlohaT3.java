@@ -15,7 +15,15 @@ public class Cviko11_UlohaT3
     //
     public static int pocetVelkychObrazku(int[] px)
     {
-        return 0;
+        int count = 0;
+        for(int i=0; i <px.length;i+=2){
+            if(px[i] * px[i+1] > 1_000_000){
+                count++;
+            }
+        }
+        return count;
     }
+
+
 
 }
